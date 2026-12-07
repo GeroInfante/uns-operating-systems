@@ -1,10 +1,4 @@
 .vscode/*
 *bin/
 *main
-*cliente
-*compilar
-*despachador
-*empleadoHamburguesa
-*empleadoPapas
-*empleadoVegano
-*rm
+*.o
